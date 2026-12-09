@@ -1,10 +1,10 @@
 {
-  "version": "6.6.6",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.6.6/DotaBooster-Setup.exe",
-  "sha256": "cde5d26079282d6b24d6d12290a47bc8e39fcf3d2accb3aaedd67756b39186d9",
-  "size": 27578348,
-  "notes": "DotaBooster 6.6.6: вкладки скинов и окружения больше не зависают и не открываются пустыми; карточки появляются сразу, сброс прокрутки, ускоренный resize.",
-  "published_at": "2026-12-09T19:15:28+00:00",
+  "version": "6.6.7",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.6.7/DotaBooster-Setup.exe",
+  "sha256": "078c01eed491fe62dbd8552fd6df6a7e77d5738f3b44a8a6fb4493d06b00a3f4",
+  "size": 27579990,
+  "notes": "DotaBooster 6.6.7: вставка ключа и HWID через Ctrl+V, кнопка «Вставить» в keygen, исправлены пустые вкладки скинов/окружения.",
+  "published_at": "2026-12-09T19:41:53+00:00",
   "mandatory": false,
-  "signature": "5TXF8jGy/jdVJ73zrNaTqtEhgHUHA6/cg9TiFTsfzSGu+PMX678UbFeU3SqoEk/mDLhsKi8ijm6+tJuJqJA1BQ=="
+  "signature": "XMarTaYygvGTKrP+cdJ/Vcci6yHnky9adihFNGC3Ppy7vRB9M96tQru87rDvZ7Yu+tEUXNRC9Bu6j6ETAcIQCw=="
 }
