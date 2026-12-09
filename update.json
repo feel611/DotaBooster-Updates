@@ -1,0 +1,10 @@
+{
+  "version": "6.6.1",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.6.1/DotaBooster-Setup.exe",
+  "sha256": "c7404b8904e7dc325b9f90ab20cc51ae094cb009216edf689d4b07a46c8863ba",
+  "size": 27550761,
+  "notes": "DotaBooster 6.6.1: новый канал feel611, мониторинг, окружение, скины героев и мгновенное восстановление после resize.",
+  "published_at": "2026-12-09T15:07:38+00:00",
+  "mandatory": false,
+  "signature": "ZPFCJMAJPOHRNlQV1+wAv+rGq2b/EbzaZkVIca0DpyrCxGuljfQ66TkZ8u18FmephJ0Y4xsTwy6zlARQf5SuAQ=="
+}
