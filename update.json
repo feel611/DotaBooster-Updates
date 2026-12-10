@@ -1,10 +1,10 @@
 {
-  "version": "6.6.7",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.6.7/DotaBooster-Setup.exe",
-  "sha256": "078c01eed491fe62dbd8552fd6df6a7e77d5738f3b44a8a6fb4493d06b00a3f4",
-  "size": 27579990,
-  "notes": "DotaBooster 6.6.7: вставка ключа и HWID через Ctrl+V, кнопка «Вставить» в keygen, исправлены пустые вкладки скинов/окружения.",
-  "published_at": "2026-12-09T19:41:53+00:00",
+  "version": "6.7.0",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.7.0/DotaBooster-Setup.exe",
+  "sha256": "db5ad42af869219c29d2d50fb81584037f5733941f73070451b56bdb6302b87a",
+  "size": 20413373,
+  "notes": "DotaBooster 6.7.0: новая вкладка «Автокликер» — 1-100 CPS, ЛКМ/ПКМ/СКМ, режимы переключения и удержания, горячие клавиши F1-F12 и счётчик кликов. Клики через SendInput, горячая клавиша работает при фокусе на игре. Меню уплотнено под 13 вкладок.",
+  "published_at": "2026-12-10T11:18:57+00:00",
   "mandatory": false,
-  "signature": "XMarTaYygvGTKrP+cdJ/Vcci6yHnky9adihFNGC3Ppy7vRB9M96tQru87rDvZ7Yu+tEUXNRC9Bu6j6ETAcIQCw=="
+  "signature": "bzAe6H7YNAzYaXnsC35m4kaldL21c0gn2wUMZ3e2mqB4leID0TGXsJX/RCvV+PS4439QBLz2QDVXDgJkwIfkAQ=="
 }
