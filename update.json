@@ -1,10 +1,10 @@
 {
-  "version": "6.11.0",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.11.0/DotaBooster-Setup.exe",
-  "sha256": "7927dab82aee9ee5746fdc5522277056a248202ab24710afba348a22ee53a214",
-  "size": 20482678,
-  "notes": "DotaBooster 6.11.0 SAFE: единый mod-launcher визуал для скинов и окружения, исправлены Visual Mods в синей теме, темы Red/Black и Azure/Blue, RU/EN.",
-  "published_at": "2026-12-11T20:23:36+00:00",
+  "version": "6.11.1",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.11.1/DotaBooster-Setup.exe",
+  "sha256": "fae383b0d479c69093acfa90747fafdac236a8c2941b39c4e23cacb53859c9dd",
+  "size": 20482012,
+  "notes": "DotaBooster 6.11.1 SAFE: русские названия всех пунктов меню и страниц, исправлен Visual Mods в синей теме, единый mod-launcher визуал, темы Red/Azure, RU/EN.",
+  "published_at": "2026-12-11T20:32:52+00:00",
   "mandatory": false,
-  "signature": "yqAx6O8UpIBDQf0EpMETxuGI7QH/L77TWJ3e+cyxAS2hfH+V4ndf2uKb9l1zU05wAsvq5MZrGNGRjKFHVul2Bw=="
+  "signature": "qZ1hBMzz4IliHZeqC40JnmXc+9zuiFpP5gqSA4fW0kKkB3KgnqdRyLxiLiYTx4b+wLDFwRc+5IZ8lAE/ltBVAg=="
 }
