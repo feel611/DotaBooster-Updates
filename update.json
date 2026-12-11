@@ -1,10 +1,10 @@
 {
-  "version": "6.7.0",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.7.0/DotaBooster-Setup.exe",
-  "sha256": "db5ad42af869219c29d2d50fb81584037f5733941f73070451b56bdb6302b87a",
-  "size": 20413373,
-  "notes": "DotaBooster 6.7.0: новая вкладка «Автокликер» — 1-100 CPS, ЛКМ/ПКМ/СКМ, режимы переключения и удержания, горячие клавиши F1-F12 и счётчик кликов. Клики через SendInput, горячая клавиша работает при фокусе на игре. Меню уплотнено под 13 вкладок.",
-  "published_at": "2026-12-10T11:18:57+00:00",
+  "version": "6.8.0",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.8.0/DotaBooster-Setup.exe",
+  "sha256": "b9fedde90765c95b558459526bb0c55010fff6cbc4e04033785e812563d28097",
+  "size": 27703815,
+  "notes": "DotaBooster 6.8.0 SAFE: новый полупрозрачный экран входа, прозрачность приложения, Ed25519-лицензия, обновлённые настройки. Автокликер удалён из публичной сборки.",
+  "published_at": "2026-12-11T17:03:05+00:00",
   "mandatory": false,
-  "signature": "bzAe6H7YNAzYaXnsC35m4kaldL21c0gn2wUMZ3e2mqB4leID0TGXsJX/RCvV+PS4439QBLz2QDVXDgJkwIfkAQ=="
+  "signature": "sf5ir+DrBSVuIlUN9hr2ErGtId+RfYibYh68PLOLgQrBZHDVKSAnLtRevKZZBHNShCBiOIAlFr6sXt26yhHYCQ=="
 }
