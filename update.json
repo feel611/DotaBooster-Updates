@@ -1,10 +1,10 @@
 {
-  "version": "6.13.2",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.13.2/DotaBooster-Setup.exe",
-  "sha256": "fcbb17ac333c01e46d6200d7bc90a29d398880324a777f2cf55e7a7e582d7eb0",
-  "size": 21690528,
-  "notes": "DotaBooster 6.13.2 SAFE: свечение вокруг курсора выключено по умолчанию и включается в настройках; мягкий фоновый ореол не выходит за края окна; плавное движение без рывков; переключатель сохраняется между запусками; UI-фиксы и анимированная свеча.",
-  "published_at": "2026-12-12T10:32:57+00:00",
+  "version": "6.13.3",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.13.3/DotaBooster-Setup.exe",
+  "sha256": "57a292f61d8d54352caaaa8dccf0dcc5fea6332feb7e77b35639ce4a5a7356dd",
+  "size": 21701661,
+  "notes": "DotaBooster 6.13.3 SAFE: свечение вокруг курсора рисуется отдельным прозрачным layered-окном без тёмного фона; за границами окна обрезается только внешняя часть света; плавное следование; по умолчанию у клиентов выключено и включается в настройках.",
+  "published_at": "2026-12-12T10:45:32+00:00",
   "mandatory": false,
-  "signature": "xUUmf5AzLXIas0OAzk3FeoaTv2pyChl9arEbhDrIrDjI98y1KaqWBLpaXQN/gWVHtqEY6d85vrHmUNdzO5mTDA=="
+  "signature": "0Y0rn6AG6/A0tFNT2v7c2nSbRTqtGnuThbyXuhGq3nxQ3y8UKI5TRr5fyGMZg2qtgYpxUi09TyQDHECbwXK4Ag=="
 }
