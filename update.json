@@ -1,10 +1,10 @@
 {
-  "version": "6.13.3",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.13.3/DotaBooster-Setup.exe",
-  "sha256": "57a292f61d8d54352caaaa8dccf0dcc5fea6332feb7e77b35639ce4a5a7356dd",
-  "size": 21701661,
-  "notes": "DotaBooster 6.13.3 SAFE: свечение вокруг курсора рисуется отдельным прозрачным layered-окном без тёмного фона; за границами окна обрезается только внешняя часть света; плавное следование; по умолчанию у клиентов выключено и включается в настройках.",
-  "published_at": "2026-12-12T10:45:32+00:00",
+  "version": "6.14.0",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.14.0/DotaBooster-Setup.exe",
+  "sha256": "bc636fa690cfebd2a7bbf2de92220ebe3da1bacd98ef085108bee5fda18d1207",
+  "size": 21717080,
+  "notes": "DotaBooster 6.14.0 SAFE: в каталог добавлены все 203 VPK-эффекта из D2PFX (эффекты предметов, шейдеры, эффекты боевых пропусков, дальние атаки, high five) с реальными ссылками, размерами и SHA-256; раздел переименован в «Мир и эффекты».",
+  "published_at": "2026-12-12T17:07:09+00:00",
   "mandatory": false,
-  "signature": "0Y0rn6AG6/A0tFNT2v7c2nSbRTqtGnuThbyXuhGq3nxQ3y8UKI5TRr5fyGMZg2qtgYpxUi09TyQDHECbwXK4Ag=="
+  "signature": "abnYBVVR7g52pwbwY6G/fEpir8Pc6kzfcz7FElb58iXVG/PsvSmkb3MXQv3VnDlFP3TH3dY4ivcDHRipyIbICw=="
 }
