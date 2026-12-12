@@ -1,10 +1,10 @@
 {
-  "version": "6.11.2",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.11.2/DotaBooster-Setup.exe",
-  "sha256": "7ee1a6432002fe264774e6d5176204876f715807c283563cf41b9ca761a282bd",
-  "size": 20906260,
-  "notes": "DotaBooster 6.11.2 SAFE: новая круглая аватарка в интерфейсе, окне приложения, ярлыке и установщике; исправлен Visual Mods в синей теме; русские пункты меню; темы Red/Azure, RU/EN.",
-  "published_at": "2026-12-11T21:17:16+00:00",
+  "version": "6.12.0",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.12.0/DotaBooster-Setup.exe",
+  "sha256": "263e2d8ae4a2aa30e30fb65bc790403158572c61b39e96ef50cba034cbd2c9a6",
+  "size": 21008054,
+  "notes": "DotaBooster 6.12.0 SAFE: интерактивная анимированная свеча вместо статичной аватарки — свечение, пламя, искры, задувание по клику; новая иконка приложения; исправлен Visual Mods в синей теме.",
+  "published_at": "2026-12-12T08:44:52+00:00",
   "mandatory": false,
-  "signature": "p0IFzRgsnfEdpGH8e2/3d6QAMjbaOiDDrjPERPoY1bvmUus4XYfRu420o/STUh70SfewHI0zoyZeSpyr0kXBAQ=="
+  "signature": "6vOGXg7rnRr6f7mvaTXNdawrBgK6rHZrHyr7i4QEKk94S9y8dIUy7gzxloPj7xhEKgPyn0UWwLtGQdjriQ6wBQ=="
 }
