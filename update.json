@@ -1,10 +1,10 @@
 {
-  "version": "6.18.0",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.18.0/Candle-Setup.exe",
-  "sha256": "713ae400d9d1ea596b261ea5242b974a292c0ed05abe57148caffa28c36dd738",
-  "size": 21877121,
-  "notes": "Candle 6.18.0 SAFE: новый визуал каталогов в стиле референса — сетка карточек, правая панель выбранного скина/мода, поиск по всем героям, фильтры «Все / Установленные / Избранное», избранное, всплывающие уведомления. Палитра Candle сохранена: Red и Azure.",
-  "published_at": "2026-12-14T16:34:42+00:00",
+  "version": "6.18.1",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.18.1/Candle-Setup.exe",
+  "sha256": "381bc4a020a89f4f56226a5e50c3257acc7aaabe519f03bcf0a971dbad5e1f12",
+  "size": 21888754,
+  "notes": "Candle 6.18.1 SAFE: плавная прокрутка каталогов — колесо мыши больше не дёргает карточки; прокрутка работает над сеткой, правой панелью и шапкой; подсветка карточек не мерцает во время скролла.",
+  "published_at": "2026-12-14T16:45:17+00:00",
   "mandatory": false,
-  "signature": "8/f1+gjftRqO7Md5s69zgP6ph3rP6EPM7qpUaX3q2tKdFcPDhkvm8Ezx11smiQsZRia/mkZVQg4rUn1B5XhMAQ=="
+  "signature": "OC4pyKp6as/Ozvw0fcyIKSznzXWuZ38hIcLHSCzSAxF84u4M919c5IS8migZ5hKq2l7/ugGK16Hc8rp1U3mmAg=="
 }
