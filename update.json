@@ -1,10 +1,10 @@
 {
-  "version": "6.18.1",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.18.1/Candle-Setup.exe",
-  "sha256": "381bc4a020a89f4f56226a5e50c3257acc7aaabe519f03bcf0a971dbad5e1f12",
-  "size": 21888754,
-  "notes": "Candle 6.18.1 SAFE: плавная прокрутка каталогов — колесо мыши больше не дёргает карточки; прокрутка работает над сеткой, правой панелью и шапкой; подсветка карточек не мерцает во время скролла.",
-  "published_at": "2026-12-14T16:45:17+00:00",
+  "version": "6.18.2",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.18.2/Candle-Setup.exe",
+  "sha256": "8116c00d565421e2aa293d0d35f30c7298b6240d3d93ba6a2874b58c58412a7d",
+  "size": 21913072,
+  "notes": "Candle 6.18.2 SAFE: список героев и категорий теперь компактное меню в стиле приложения — 360×340, поиск внутри, подсветка текущего героя, прокрутка, закрытие по Esc и клику снаружи. Стандартное синее меню Windows больше не используется.",
+  "published_at": "2026-12-14T16:58:33+00:00",
   "mandatory": false,
-  "signature": "OC4pyKp6as/Ozvw0fcyIKSznzXWuZ38hIcLHSCzSAxF84u4M919c5IS8migZ5hKq2l7/ugGK16Hc8rp1U3mmAg=="
+  "signature": "1xO73GGEeVzyH7QpPMLsee4tkvkZsIX554JCEMO2Sxt0hg3UaLCSWrRGdqm/ayNeCVdfKYeKR9kpibMMZJu2Bg=="
 }
