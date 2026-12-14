@@ -1,10 +1,10 @@
 {
-  "version": "6.16.0",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.16.0/Candle-Setup.exe",
-  "sha256": "d66413e50b915bdefe854dd31129d3153723da35ca634922e0eb46c128949d8f",
-  "size": 21746844,
-  "notes": "Candle 6.16.0 SAFE: встроенная поддержка — клиенты могут отправить баг или пожелание прямо из приложения (анонимный канал, без аккаунта), плюс копирование/сохранение отчёта и GitHub Issues.",
-  "published_at": "2026-12-14T10:28:02+00:00",
+  "version": "6.17.0",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.17.0/Candle-Setup.exe",
+  "sha256": "29320fdc8071141f8ba26fc1bef8c09f6bbfa673175e8eb80a4c755fc49f94cc",
+  "size": 21763178,
+  "notes": "Candle 6.17.0 SAFE: в поддержку можно прикрепить до 3 фото; они загружаются из приложения и отображаются в Candle Support Inbox вместе с обращением. Текст, контакт и сведения о системе остаются в отчёте.",
+  "published_at": "2026-12-14T10:48:09+00:00",
   "mandatory": false,
-  "signature": "CNvM7M4TroYyH9cwZiE5h+4IGisOSFkj0Y/YKq40i93Xzji4CZjhdGzRnaZW3x2bQW1yDOFUXXNz8vdM88I3AA=="
+  "signature": "rYuhgXm9CwQHkhEzfmnANNtA8pcp7Hblz92j7DNGuXsQ+ngD6DA+j6CzYijXQw1yPhpq7uaFQ8Dm+4/Q9e2ACg=="
 }
