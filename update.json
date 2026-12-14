@@ -1,10 +1,10 @@
 {
-  "version": "6.17.0",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.17.0/Candle-Setup.exe",
-  "sha256": "29320fdc8071141f8ba26fc1bef8c09f6bbfa673175e8eb80a4c755fc49f94cc",
-  "size": 21763178,
-  "notes": "Candle 6.17.0 SAFE: в поддержку можно прикрепить до 3 фото; они загружаются из приложения и отображаются в Candle Support Inbox вместе с обращением. Текст, контакт и сведения о системе остаются в отчёте.",
-  "published_at": "2026-12-14T10:48:09+00:00",
+  "version": "6.17.1",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.17.1/Candle-Setup.exe",
+  "sha256": "3abb26226848098d690565c3b74a8edaa4197dcac59f75e616770443f6e6377b",
+  "size": 21765664,
+  "notes": "Candle 6.17.1 SAFE: исправлено ложное предупреждение «Ограниченная среда» после переименования в Candle — старая папка данных DotaBooster теперь считается штатной и не блокирует запуск.",
+  "published_at": "2026-12-14T10:57:50+00:00",
   "mandatory": false,
-  "signature": "rYuhgXm9CwQHkhEzfmnANNtA8pcp7Hblz92j7DNGuXsQ+ngD6DA+j6CzYijXQw1yPhpq7uaFQ8Dm+4/Q9e2ACg=="
+  "signature": "R7Mg0Pews0Tyz8ONDXeWgf18uyi1UvzJfQqEFXnMEO4SI04oWTt1IrC+5cuiOSulXUM+2H5ls5y5gmdMP2S/CA=="
 }
