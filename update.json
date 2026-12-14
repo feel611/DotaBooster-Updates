@@ -1,10 +1,10 @@
 {
-  "version": "6.17.1",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.17.1/Candle-Setup.exe",
-  "sha256": "3abb26226848098d690565c3b74a8edaa4197dcac59f75e616770443f6e6377b",
-  "size": 21765664,
-  "notes": "Candle 6.17.1 SAFE: исправлено ложное предупреждение «Ограниченная среда» после переименования в Candle — старая папка данных DotaBooster теперь считается штатной и не блокирует запуск.",
-  "published_at": "2026-12-14T10:57:50+00:00",
+  "version": "6.18.0",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.18.0/Candle-Setup.exe",
+  "sha256": "713ae400d9d1ea596b261ea5242b974a292c0ed05abe57148caffa28c36dd738",
+  "size": 21877121,
+  "notes": "Candle 6.18.0 SAFE: новый визуал каталогов в стиле референса — сетка карточек, правая панель выбранного скина/мода, поиск по всем героям, фильтры «Все / Установленные / Избранное», избранное, всплывающие уведомления. Палитра Candle сохранена: Red и Azure.",
+  "published_at": "2026-12-14T16:34:42+00:00",
   "mandatory": false,
-  "signature": "R7Mg0Pews0Tyz8ONDXeWgf18uyi1UvzJfQqEFXnMEO4SI04oWTt1IrC+5cuiOSulXUM+2H5ls5y5gmdMP2S/CA=="
+  "signature": "8/f1+gjftRqO7Md5s69zgP6ph3rP6EPM7qpUaX3q2tKdFcPDhkvm8Ezx11smiQsZRia/mkZVQg4rUn1B5XhMAQ=="
 }
