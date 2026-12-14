@@ -1,10 +1,10 @@
 {
-  "version": "6.14.1",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.14.1/DotaBooster-Setup.exe",
-  "sha256": "ac08665060871187483f007a7614be49603faaf94e6926933f1941710b5d7383",
-  "size": 21714950,
-  "notes": "DotaBooster 6.14.1 SAFE: раздел «Мир и эффекты» и «Скины героев» теперь занимают всю высоту окна, каталог прокручивается до нижней панели; 203 VPK-эффекта в каталоге.",
-  "published_at": "2026-12-12T17:18:36+00:00",
+  "version": "6.15.0",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.15.0/Candle-Setup.exe",
+  "sha256": "77a33be238cf31b447f81f95941a067c60fc7dd8d358daf69c1e3ae1b9c5e0b2",
+  "size": 21714374,
+  "notes": "Candle 6.15.0 SAFE: бустер переименован в Candle; новый Candle.exe, установщик Candle-Setup.exe, ярлык и оформление. Сохранены лицензия, настройки, 419 модов и 203 VPK-эффекта.",
+  "published_at": "2026-12-14T10:10:06+00:00",
   "mandatory": false,
-  "signature": "tjB3kOSGPkUE9ApG6+pUCmFqhxo4qrIF6eGQ98ml7ye+K++ceLBsHPxrvvisu75g02j5rQO9QiY4r4gYLLrECA=="
+  "signature": "K8bdj5QbPkRTcjzB3N/lul8wXCVkO9bmFuzhhKUla7+wSuscNVoBslfj7TxAOyxhcniShPSiBeufDrtkkgnSAA=="
 }
