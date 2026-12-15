@@ -1,10 +1,10 @@
 {
-  "version": "6.19.1",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.19.1/Candle-Setup.exe",
-  "sha256": "6114454c57860e5a35f20c25848ebabfe61da68d1c013fe379e845ab7d8eefbf",
-  "size": 22356930,
-  "notes": "Candle 6.19.1 — Sirocco Edition SAFE: ярче пустынный фон по краям, доработаны размеры элементов под Sirocco (шапка 66, логотип 30, кнопки 34, рейка 52/42/6, иконки 18, карточки 9, переключатели 34×20, слайдер 4 px/14 px), двухколоночная главная с Dota-артом, Onest, янтарная палитра.",
-  "published_at": "2026-12-15T17:24:21+00:00",
+  "version": "6.19.2",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.19.2/Candle-Setup.exe",
+  "sha256": "711d5990d90f0228666670f4cfd94724f1505cdb4b2c1cb95a4f8dfd43e2bf79",
+  "size": 22388801,
+  "notes": "Candle 6.19.2 — Sirocco Edition SAFE: карточки получили аккуратные иконки-бейджи и статусные пилюли — на главной, в статистике, мониторинге, настройках, каталогах, поддержке и других разделах; пустые правые части заголовков заменены на янтарные иконки, добавлены VAC-SAFE, LIVE и SIROCCO пилюли. Также исправлен пустынный фон по краям окна и экран входа.",
+  "published_at": "2026-12-15T17:57:09+00:00",
   "mandatory": false,
-  "signature": "sDwmuDhSE2tGiUcOtyxWULiA9uv6jmlwqUA0EHQZBl9EiB3tk1/I0eA+VZ6ZAYN6e/Ku+kzd3Et+gmTsrDgmAQ=="
+  "signature": "aIeO9zMd45eRFpYY5ukO/CirgxGOneam183P3XQB7hs1/kdkLLhp1nc8FJS5LMELPb6M+CuPxUBVpmzpvLutDA=="
 }
