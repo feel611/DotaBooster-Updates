@@ -1,10 +1,10 @@
 {
-  "version": "6.20.0",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.20.0/Candle-Setup.exe",
-  "sha256": "6a835db41665c7595954019874ffb8edbfb48a8451c3d9da8c6e86e501f819fd",
-  "size": 22846457,
-  "notes": "Candle 6.20.0 — Sirocco / Dota Glass SAFE: убраны значки-бейджи с карточек; вместо них — полноценное оформление пластинок: размытый Dota 2 фон на всё окно, тёмное стекло, крупные арты в карточках каталога с плавным затемнением, большая картинка в панели выбранного скина, постер Dota 2 в настройках и на входе, прозрачные заголовки разделов поверх фона. Все функции Candle сохранены.",
-  "published_at": "2026-12-15T18:38:50+00:00",
+  "version": "6.21.0",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.21.0/Candle-Setup.exe",
+  "sha256": "f7ef48cda24ce1963615bbb4abdcc545bc58755ebd7a2c17839b79b278ade822",
+  "size": 22845701,
+  "notes": "Candle 6.21.0 — скругления везде: окно, рейка, картинки и постеры, карточки, попап выбора героя, подсказки, заголовки установленных скинов/окружения, миниатюры. Убран квадратный фон-обёртка у попапа; у окна скруглены внешние углы. Функции не менялись.",
+  "published_at": "2026-12-15T18:52:16+00:00",
   "mandatory": false,
-  "signature": "t1VrS0Rhyru/Dt25AP2VnPz2WMv9bSCRtSR+SLVFmNLmZPK9OyU0+DAQIq3sUvDScHlBYudJPmehSnA02C3gDA=="
+  "signature": "zDFfq38wlE6ngelpL4o1hPyzTU8/W/fSbaebrM6s6S3nPgfshKGI2CxdzlrFddZmggItQxfedWOJqGs/JDR2Cw=="
 }
