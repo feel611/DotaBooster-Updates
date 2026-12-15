@@ -1,10 +1,10 @@
 {
-  "version": "6.21.0",
-  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.21.0/Candle-Setup.exe",
-  "sha256": "f7ef48cda24ce1963615bbb4abdcc545bc58755ebd7a2c17839b79b278ade822",
-  "size": 22845701,
-  "notes": "Candle 6.21.0 — скругления везде: окно, рейка, картинки и постеры, карточки, попап выбора героя, подсказки, заголовки установленных скинов/окружения, миниатюры. Убран квадратный фон-обёртка у попапа; у окна скруглены внешние углы. Функции не менялись.",
-  "published_at": "2026-12-15T18:52:16+00:00",
+  "version": "6.22.0",
+  "download_url": "https://github.com/feel611/DotaBooster-Updates/releases/download/v6.22.0/Candle-Setup.exe",
+  "sha256": "6b65fad1c11a1e31501e0b7a126e1c4cf2d946c678eff3941354871b936efcfd",
+  "size": 22857397,
+  "notes": "Candle 6.22.0 — сглаженные скругления: окно скруглено сильнее (радиус 40), рейка, активные плитки, переключатели, ползунки, картинки каталога и миниатюры получили сглаженные (anti-aliased) края; убраны пиксельные ступеньки на картинках/плашках; исправлен рендер карточек каталога 1:1.",
+  "published_at": "2026-12-15T19:25:02+00:00",
   "mandatory": false,
-  "signature": "zDFfq38wlE6ngelpL4o1hPyzTU8/W/fSbaebrM6s6S3nPgfshKGI2CxdzlrFddZmggItQxfedWOJqGs/JDR2Cw=="
+  "signature": "CZQq/53E+5FUEy3dEnVdGYhxZdICok37kkl8JQUnS1ILrfYdVlkInQIMA4oTTkSZ4wPeZoTVH2pB5RML7W2VBQ=="
 }
